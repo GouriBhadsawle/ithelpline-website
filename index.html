@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Helpline | Microsoft & Google Cloud Partner</title>
+  <meta name="description" content="Authorized Microsoft & Google Cloud Partner. Simplified license procurement, seamless enterprise migration, and expert IT support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<div class="page-frame">
+
+  <!-- ==========================================
+       NAVIGATION BAR
+       ========================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo-link">
+        <img src="images/ithelpline_logo.png" alt="IT Helpline Logo" class="logo-img">
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+
+        <li class="dropdown">
+          <a href="#products" class="dropdown-link">Products <span class="arrow">▼</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="#ms-solutions">Microsoft 365 & Copilot</a></li>
+            <li><a href="#google-solutions">Google Workspace</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#services" class="dropdown-link">Services <span class="arrow">▼</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="#web-design">Website Design Solutions</a></li>
+            <li><a href="#graphic-design">Graphic Design Services</a></li>
+            <li><a href="#digital-marketing">Digital Marketing Services</a></li>
+            <li><a href="#data-annotation">AI Data Annotation & Data Quality Specialist</a></li>
+			<li><a href="#Video-Production">Corporate Video Production</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact" class="btn-teal nav-btn">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ==========================================
+       HERO SECTION — dramatic dark hero
+       ========================================== -->
+  <section id="home" class="hero">
+    <div class="hero-grid-pattern"></div>
+    <div class="container hero-container">
+
+      <!-- Left Hero Text -->
+      <div class="hero-text">
+        <h1 class="hero-title">Empower Your Business with<br><span class="hero-accent">Cloud Licensing<svg class="accent-underline" viewBox="0 0 300 12" preserveAspectRatio="none"><path d="M2 8 Q 75 2, 150 6 T 298 5" fill="none" stroke="url(#accent-grad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/><defs><linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4DB8BF"/><stop offset="50%" stop-color="#1FA0A8"/><stop offset="100%" stop-color="#4DB8BF"/></linearGradient></defs></svg></span> & Services</h1>
+        <p class="hero-subtitle">Authorized Microsoft & Google Cloud Partner — licensing, migration, and enterprise IT support under one roof.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-teal">Get Instant Quote →</a>
+          <a href="#products" class="btn-secondary">Explore Solutions</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-badge">
+            <svg width="16" height="16" viewBox="0 0 23 23" fill="none"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>
+            Microsoft Partner
+          </div>
+          <span class="trust-dot"></span>
+          <div class="trust-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+            Google Cloud Partner
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Visual Cloud Stack Card -->
+      <div class="hero-visual">
+        <div class="glass-card">
+          <div class="card-header">
+            <div class="card-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="card-title">Enterprise Cloud Stack</span>
+          </div>
+
+          <div class="stack-list">
+            <div class="stack-item">
+              <div class="stack-icon">
+                <svg width="22" height="22" viewBox="0 0 23 23" fill="none"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>
+              </div>
+              <div class="stack-info">
+                <h4>Microsoft 365 & Copilot</h4>
+                <p>Business Premium, Enterprise E3/E5 & AI</p>
+              </div>
+              <span class="status-badge licensing">Licensing</span>
+            </div>
+
+            <div class="stack-item">
+              <div class="stack-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+              </div>
+              <div class="stack-info">
+                <h4>Google Workspace</h4>
+                <p>Starter, Standard & Enterprise Cloud Email</p>
+              </div>
+              <span class="status-badge licensing">Licensing</span>
+            </div>
+
+            <div class="stack-item">
+              <div class="stack-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CC4CB" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              </div>
+              <div class="stack-info">
+                <h4>Microsoft Azure Infrastructure</h4>
+                <p>Cloud Security, Virtual Machines & Migration</p>
+              </div>
+              <span class="status-badge service">Service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       VALUE STRIP — bridges hero into content
+       ========================================== -->
+  <div class="value-strip">
+    <div class="container value-strip-inner">
+      <div class="value-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <span>Cloud Licensing Expert</span>
+      </div>
+      <div class="value-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <span>Zero-Downtime Migration</span>
+      </div>
+      <div class="value-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Dedicated Expert Support</span>
+      </div>
+      <div class="value-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Enterprise-Grade Security</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       ABOUT US SECTION
+       ========================================== -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Who We Are</span>
+        <h2 class="section-title">Architecting Digital & Cloud Excellence</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Story & Mission -->
+        <div class="about-main-card reveal">
+          <h3>Driving Sustainable Business Growth</h3>
+          <p>At <strong>IT Helpline</strong>, we specialize in bridging the gap between modern technology and real business performance. As an authorized Microsoft and Google Cloud partner, we streamline cloud licensing, deployment, and digital transformation for growing businesses.</p>
+          <p>Our focus is on high reliability, strict quality control, and direct technical support—allowing your internal teams to scale seamlessly without IT bottlenecks.</p>
+        </div>
+
+        <!-- Right: 4 Core Pillars Grid -->
+        <div class="about-pillars">
+          <div class="pillar-card reveal" style="transition-delay:0.05s">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <div>
+              <h4>Certified Expertise</h4>
+              <p>Certified engineers for Microsoft 365, Azure, and Google Cloud deployment.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card reveal" style="transition-delay:0.1s">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <div>
+              <h4>Seamless Migration</h4>
+              <p>Zero downtime email and server migration executed with precision.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card reveal" style="transition-delay:0.2s">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h4>Proactive Helpdesk</h4>
+              <p>Dedicated technical assistance for quick query resolution and maintenance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PRODUCTS SECTION
+       ========================================== -->
+  <section id="products" class="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">What We Provide</span>
+        <h2 class="section-title">Cloud Licensing & Enterprise Software</h2>
+      </div>
+
+      <!-- Microsoft Category -->
+      <div class="product-category ms-category reveal" id="ms-solutions">
+        <div class="category-header">
+          <div class="cat-title-group">
+            <div class="cat-svg-icon">
+              <svg width="30" height="30" viewBox="0 0 23 23" fill="none"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H1z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H1z"/></svg>
+            </div>
+            <div>
+              <h3>Microsoft Solutions</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="product-card ms-border">
+            <div class="card-top"><span class="card-badge ms-badge">Licensing</span></div>
+            <h3>Microsoft 365</h3>
+            <p>Complete suite including Word, Excel, Teams, Exchange, and advanced security for modern workplaces.</p>
+            <ul class="product-features">
+              <li>Business Basic, Standard & Premium</li>
+              <li>Enterprise E3 & E5 Plans</li>
+            </ul>
+          </div>
+
+          <div class="product-card ms-border">
+            <div class="card-top"><span class="card-badge ms-badge">Licensing</span></div>
+            <h3>Microsoft Teams</h3>
+            <p>Unified communication platform for video meetings, team chat, document sharing, and app integration.</p>
+            <ul class="product-features">
+              <li>Seamless collaboration tools</li>
+              <li>Secure enterprise messaging</li>
+            </ul>
+          </div>
+
+          <div class="product-card ms-border">
+            <div class="card-top"><span class="card-badge ms-badge">Licensing & AI</span></div>
+            <h3>Microsoft Copilot</h3>
+            <p>Next-gen AI assistant integrated directly into Office apps to automate workflows and accelerate work.</p>
+            <ul class="product-features">
+              <li>Copilot for Microsoft 365</li>
+              <li>AI productivity booster</li>
+            </ul>
+          </div>
+
+          <div class="product-card ms-border">
+            <div class="card-top"><span class="card-badge ms-badge">Licensing</span></div>
+            <h3>Windows Enterprise</h3>
+            <p>Advanced security and device management operating system built for enterprise scalability.</p>
+            <ul class="product-features">
+              <li>Windows 11 Enterprise E3/E5</li>
+              <li>Advanced security controls</li>
+            </ul>
+          </div>
+
+          <div class="product-card ms-border">
+            <div class="card-top"><span class="card-badge ms-badge">Cloud</span></div>
+            <h3>Microsoft Azure</h3>
+            <p>Flexible cloud computing platform for hosting applications, virtual servers, storage, and databases.</p>
+            <ul class="product-features">
+              <li>Pay-as-you-go cloud server setup</li>
+              <li>Cloud security & backups</li>
+            </ul>
+          </div>
+
+          <div class="product-card ms-border">
+            <div class="card-top"><span class="card-badge ms-badge">Storage</span></div>
+            <h3>OneDrive for Business</h3>
+            <p>Secure cloud storage enabling teams to store, share, and sync files safely from any device.</p>
+            <ul class="product-features">
+              <li>1TB+ storage per user</li>
+              <li>Real-time file collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Category -->
+      <div class="product-category google-category reveal" id="google-solutions">
+        <div class="category-header">
+          <div class="cat-title-group">
+            <div class="cat-svg-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+            </div>
+            <div>
+              <h3>Google Solutions</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="product-card google-border">
+            <div class="card-top"><span class="card-badge google-badge">Licensing</span></div>
+            <h3>Google Workspace</h3>
+            <p>Professional custom domain email (Gmail), Drive, Docs, Meet, and Calendar for seamless teamwork.</p>
+            <ul class="product-features">
+              <li>Business Starter, Standard & Plus</li>
+              <li>Enterprise security & admin controls</li>
+            </ul>
+          </div>
+
+          <div class="product-card google-border">
+            <div class="card-top"><span class="card-badge google-badge">Cloud</span></div>
+            <h3>Google Cloud Services</h3>
+            <p>High-performance Google infrastructure for app development, AI tools, and secure cloud storage.</p>
+            <ul class="product-features">
+              <li>Cloud Compute & Database</li>
+              <li>Scalable infrastructure deployment</li>
+            </ul>
+          </div>
+
+          <div class="product-card google-border">
+            <div class="card-top"><span class="card-badge google-badge">Service</span></div>
+            <h3>Google SEO & Search Growth</h3>
+            <p>Data-driven search engine optimization strategies to boost Google rankings and drive traffic.</p>
+            <ul class="product-features">
+              <li>Technical & On-Page SEO</li>
+              <li>Google Business Profile setup</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">What We Do</span>
+        <h2 class="section-title">Our Core Services</h2>
+      </div>
+
+      <div class="grid-2">
+        <!-- Service 1: Website Design -->
+        <div class="service-card reveal" id="web-design">
+          <div class="service-header">
+            <div class="service-icon-box blue-art">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <span class="service-number">01</span>
+          </div>
+          <h3>Website Design Solutions</h3>
+          <p>We create modern, responsive, and high-performing websites that look great, engage visitors, and drive business growth—from corporate websites to e-commerce platforms.</p>
+          <ul class="service-tags">
+            <li>Corporate Websites</li>
+            <li>E-Commerce</li>
+            <li>Responsive UI/UX</li>
+          </ul>
+        </div>
+
+        <!-- Service 2: Graphic Design -->
+        <div class="service-card reveal" id="graphic-design">
+          <div class="service-header">
+            <div class="service-icon-box purple-art">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            </div>
+            <span class="service-number">02</span>
+          </div>
+          <h3>Graphic Design Services</h3>
+          <p>Make your brand stand out with creative, professional designs—from logos and social media creatives to brochures, packaging, menus, and more.</p>
+          <ul class="service-tags">
+            <li>Brand Identity & Logos</li>
+            <li>Social Media Creatives</li>
+            <li>Print & Packaging</li>
+          </ul>
+        </div>
+
+        <!-- Service 3: Digital Marketing -->
+        <div class="service-card reveal" id="digital-marketing">
+          <div class="service-header">
+            <div class="service-icon-box green-art">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 6l-9.5 9.5-5-5L1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <span class="service-number">03</span>
+          </div>
+          <h3>Digital Marketing Services</h3>
+          <p>Grow your online presence and generate quality leads with our results-driven digital marketing solutions, including SEO, social media, paid advertising, content, and lead generation.</p>
+          <ul class="service-tags">
+            <li>SEO & Paid Ads</li>
+            <li>Social Media Strategy</li>
+            <li>Lead Generation</li>
+          </ul>
+        </div>
+
+        <!-- Service 4: Data Annotation -->
+        <div class="service-card reveal" id="data-annotation">
+          <div class="service-header">
+            <div class="service-icon-box orange-art">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <span class="service-number">04</span>
+          </div>
+          <h3>AI Data Annotation & Data Quality Specialist Services</h3>
+          <p>Transform raw data into AI-ready datasets with accurate data annotation, labeling, sentiment analysis, intent classification, and entity tagging.</p>
+          <ul class="service-tags">
+            <li>AI Dataset Labeling</li>
+            <li>Sentiment Analysis</li>
+            <li>Entity Tagging</li>
+          </ul>
+        </div>
+		
+		<!-- Service 5: Corporate Video Production -->
+        <div class="service-card reveal" id="Video-Production">
+          <div class="service-header">
+            <div class="service-icon-box green-art">
+              <svg width="24" height="24" 
+     viewBox="0 0 24 24"
+     fill="none"
+     stroke="currentColor"
+     stroke-width="2"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <rect x="2" y="6" width="15" height="12" rx="2"></rect>
+    <polygon points="17,10 22,7 22,17 17,14"></polygon>
+
+</svg>
+            </div>
+            <span class="service-number">05</span>
+          </div>
+          <h3>Corporate Video Production, Photography & Videography</h3>
+          <p>IT Helpline offers end-to-end corporate video production, professional photography, videography, drone shoots, editing and post-production services that help businesses create engaging visual content and strengthen their brand presence</p>
+          <ul class="service-tags">
+            <li>Drone Production</li>
+            <li>Photography & Videography</li>
+            <li>Post Production & Editing</li>
+          </ul>
+		</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Get In Touch</span>
+        <h2 class="section-title">Let's Start a Conversation</h2>
+        <p class="section-desc">Have a question or need a custom solution? Reach out to our team today.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <!-- Left Side: Contact Info Card -->
+        <div class="contact-info-card reveal">
+          <div>
+            <h3>Contact Information</h3>
+            <p class="info-desc">Feel free to reach out to us for any inquiries or to schedule a consultation. We look forward to working with you!</p>
+          </div>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Our Office Address</strong>
+                <p>Flat No.: 5-26-13/2, Guruchhaya Building,<br>Paithan Gate Road, Near Old MGM Hospital,<br>Ajab Nagar, Chhatrapati Sambhajinagar,<br>Maharashtra - 431001</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Call / WhatsApp</strong>
+                <p> 84596 58348</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Email Us</strong>
+                <p>sales@ithelpline.co.in</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="support-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            <span>Certified Microsoft & Google Cloud Experts</span>
+          </div>
+        </div>
+
+        <!-- Right Side: Contact Form Card -->
+        <form id="contact-form" class="contact-form-card reveal">
+          <div class="form-group">
+            <label for="from_name">Full Name *</label>
+            <input type="text" id="from_name" name="from_name" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="from_email">Business Email *</label>
+            <input type="email" id="from_email" name="from_email" placeholder="name@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="from_contact">Phone Number</label>
+            <input type="tel" id="from_contact" name="from_contact" placeholder="84596 58348">
+          </div>
+
+          <div class="form-group">
+            <label for="from_solution">How can we help? *</label>
+            <textarea id="from_solution" name="from_solution" rows="4" placeholder="Tell us about your requirements..." required></textarea>
+          </div>
+
+          <button type="submit" id="submit-btn" class="btn-teal btn-block">Send Message →</button>
+          <p id="form-status" class="status-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+
+      <!-- Col 1: Brand Info -->
+      <div class="footer-col brand-col">
+        <img src="images/ithelpline_logo.png" alt="IT Helpline Logo" class="footer-logo">
+        <p class="footer-tagline">IT Helpline - Your Pathway to Digital Excellence</p>
+        <p class="footer-text">We help businesses grow with innovative, practical, and result-driven digital solutions. From web development & marketing to official cloud licensing.</p>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Products & Licensing</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Key Solutions -->
+      <div class="footer-col">
+        <h4>Our Solutions</h4>
+        <ul class="footer-links">
+          <li><a href="#ms-solutions">Microsoft 365 & Copilot</a></li>
+          <li><a href="#google-solutions">Google Workspace</a></li>
+          <li><a href="#web-design">Website Design</a></li>
+          <li><a href="#digital-marketing">Digital Marketing & SEO</a></li>
+          <li><a href="#data-annotation">Data Annotation</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Reach Us -->
+      <div class="footer-col contact-col">
+        <h4>Reach Us</h4>
+        <p><strong>Address:</strong> Flat No.: 5-26-13/2, Guruchhaya Building,<br>Paithan Gate Road, Near Old MGM Hospital,<br>Ajab Nagar, Chhatrapati Sambhajinagar,<br>Maharashtra - 431001</p>
+        <p><strong>Phone:</strong> 84596 58348</p>
+        <p><strong>Email:</strong> sales@ithelpline.co.in</p>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="container bottom-container">
+        <p>&copy; 2026 IT Helpline. All Rights Reserved.</p>
+        <p>Authorized Microsoft & Google Cloud Partner</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ---- Navbar scroll shadow ----
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 10);
+    });
+
+    // ---- Mobile hamburger ----
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    const navOverlay = document.getElementById('navOverlay');
+    const body = document.body;
+
+    function toggleNav(open) {
+      const isActive = open !== undefined ? open : !navLinks.classList.contains('active');
+      hamburger.classList.toggle('active', isActive);
+      navLinks.classList.toggle('active', isActive);
+      navOverlay.classList.toggle('active', isActive);
+      body.classList.toggle('nav-open', isActive);
+      hamburger.setAttribute('aria-expanded', isActive);
+    }
+
+    hamburger.addEventListener('click', () => toggleNav());
+    navOverlay.addEventListener('click', () => toggleNav(false));
+
+    navLinks.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 860) {
+          if (link.classList.contains('dropdown-link')) return;
+          toggleNav(false);
+        }
+      });
+    });
+
+    // ---- Mobile dropdown accordion ----
+    document.querySelectorAll('.dropdown > .dropdown-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        if (window.innerWidth <= 860) {
+          e.preventDefault();
+          const parent = link.closest('.dropdown');
+          const wasExpanded = parent.classList.contains('expanded');
+          document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('expanded'));
+          if (!wasExpanded) parent.classList.add('expanded');
+        }
+      });
+    });
+
+    // ---- Scroll reveal ----
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // ---- EmailJS Contact Form ----
+    emailjs.init({ publicKey: 'w-EG1BJOtlRFvjTF1' });
+
+    const contactForm = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const formStatus = document.getElementById('form-status');
+
+    contactForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      formStatus.textContent = '';
+      formStatus.style.color = '';
+
+      emailjs.sendForm('service_vy073pt', 'template_eaqfp7c', contactForm)
+        .then(function() {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message →';
+          formStatus.textContent = 'Message sent successfully! We will get back to you soon.';
+          formStatus.style.color = '#0D7376';
+          contactForm.reset();
+        })
+        .catch(function(error) {
+          console.error('EmailJS Error:', error);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message →';
+          formStatus.textContent = 'Failed to send message. Please try again or call us directly.';
+          formStatus.style.color = '#EF4444';
+        });
+    });
+
+  </script>
+
+</div>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"40d36fcd560f4ebea64f2f9b45591c33","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
